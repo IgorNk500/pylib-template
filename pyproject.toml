@@ -9,7 +9,7 @@
     description = "lib-desc"
     readme = "README.md"
     keywords = ["lib-kw"]
-    license = "MIT"
+    license = "" # Your license name
     license-files = ["LICENSE"]
     authors = [
         { name = "IgorNk500", email = "igornk500@outlook.com" },
