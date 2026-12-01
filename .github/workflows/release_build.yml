@@ -1,4 +1,4 @@
-# This workflow will collect the wheel library, add it to the release files, and upload the release to PyPi.
+# This workflow builds wheel and sdist (source distribution) for the project, adds they to the release files and uploads the release to PyPi.
 
 name: Build release
 run-name: Building release for ${{ github.event.release.name }}...
