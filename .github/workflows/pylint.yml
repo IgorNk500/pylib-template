@@ -18,7 +18,6 @@ jobs:
       uses: actions/setup-python@v3
       with:
         python-version: ${{ matrix.python-version }}
-        cache: 'pip' # Cached pip
 
     - name: Install dependencies
       run: |
