@@ -12,7 +12,7 @@
     license = "" # Your license name
     license-files = ["LICENSE"]
     authors = [
-        { name = "IgorNk500", email = "igornk500@outlook.com" },
+        { name = "Example", email = "mail@example.com" },
         # You need to use your data
     ]
     requires-python = ">=3.10.0"
@@ -24,12 +24,12 @@
     ]
 
     dependencies = [
-        "..."
+    #   "..."
     ]
 
 [project.urls]
     Homepage = "..."
-#    Documentation = ""
+#   Documentation = ""
     Repository = "..."
     Issues = "..."
     Changelog = "..."
