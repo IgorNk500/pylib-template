@@ -1,3 +1,8 @@
+> [!NOTE]
+> See [wiki](https://github.com/IgorNk500/pylib-template/wiki) for setup guide
+>
+> **Remove this text in your project**
+
 <div align="center">
 	Project logo
 	<!--
